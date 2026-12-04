@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="api.css">
+    <title>Explore the World</title>
+</head>
+
+<body>
+
+    <!-- Landing Page -->
+    <div id="homePage">
+
+        <div class="searchBox">
+
+            <h1>Explore the World</h1>
+
+            <p>Discover countries, cultures and places around the globe.</p>
+
+            <p>Enter a country name to begin your journey.</p>
+
+            <input type="text" id="countryInput"><br><br>
+
+            <button onclick="searchCountry()" class="btn-outline theme-accent">Search</button> <br>
+
+            <p class="qoute">"The world is waiting to be explored."</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Results Page -->
+    <div id="resultPage" style="display: none;">
+
+        <!-- Navbar -->
+        <nav>
+            <h2>World Explorer</h2>
+            <a href="#" onclick="goHome()">HOME</a>
+        </nav>
+
+
+        <!-- Search Section -->
+        <div class="top-search">
+
+            <input type="text" id="resultInput"><br><br>
+
+            <button onclick="searchCountry()" class="btn-outline theme-accent">Search</button>
+
+        </div>
+
+
+        <!-- Country Information -->
+        <div id="displayArea">
+
+        </div>
+
+        <button id="weatherButton" onclick="getWeather()" class="btn-outline theme-info">
+            More Details
+        </button>
+
+        <!-- Weather Information -->
+        <div id="weatherResults" style="display: none;">
+
+            <h2>Weather Information</h2>
+
+            <p id="temperature"></p>
+
+            <p id="feelsLike"></p>
+
+            <p id="humidity"></p>
+
+            <p id="windSpeed"></p>
+
+            <p id="weatherCondition"></p>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>© 2026 World Explorer. All rights reserved.</p>
+
+            <p>World Explorer | Developed by Tasnim Ahmed (2330242)</p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="api.js"></script>
+
+</body>
+</html>
